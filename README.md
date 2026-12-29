@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة dynamodb_encryption_sdk للغة APL
 
 مكتبة dynamodb_encryption_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dynamodb_encryption_sdk`.
